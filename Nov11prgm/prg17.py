@@ -1,0 +1,10 @@
+# Find  outputs (Home  work)
+a = 'Hyd'
+print('%7s'  %a)
+print('%-7s'  %a)
+print('%2s'  %a)
+print('%s'  %a)
+print('%s' , a)
+#print('%s'  a)
+#print('%s' , %a)
+print(a)

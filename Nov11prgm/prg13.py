@@ -1,0 +1,6 @@
+# Find outputs  (Home  work)
+print('Hyd')
+print()
+print('Sec')
+print()
+print('Cyb')

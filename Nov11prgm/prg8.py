@@ -1,0 +1,8 @@
+#  Find  outputs  (Home  work)
+print(bool('False'))
+print(eval('False'))
+print(bool(''))
+print(eval('  ""  '))
+#print(eval(''))
+print(eval('  " "   '))
+#print(eval(' '))

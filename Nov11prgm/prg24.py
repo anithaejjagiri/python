@@ -1,0 +1,10 @@
+#  Find  outputs  (Home  work)
+x = 25
+print(F'{x}')
+print(F'{{x}}')
+print(F'{{{x}}}')
+print(F'{{{{x}}}}')
+print(F'{{{{{x}}}}}')
+print(F'{{{{{{x}}}}}}')
+print(F'{{{{{{{x}}}}}}}')
+print(F'{{{{{{{{x}}}}}}}}')
